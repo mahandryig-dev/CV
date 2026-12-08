@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- MODIFIER : le titre affiché dans l'onglet du navigateur -->
+  <title>CV - RAKOTONIAINA Mahandry</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="cv">
+
+    <!-- ===================== BARRE LATÉRALE ===================== -->
+    <aside class="lateral">
+
+      <!-- PHOTO : remplace "photo.jpg" par le nom de ton image
+           (mets l'image dans le même dossier que ce fichier).
+           Pour la supprimer : efface toute la ligne <img ...> -->
+      <img class="photo" src="mah.jpg" alt="Photo de profil">
+
+      <!-- CONTACT : une ligne <li> = une information.
+           Pour en ajouter : copie une ligne <li>...</li> et colle-la.
+           Pour en supprimer : efface la ligne. -->
+      <h2>Contact</h2>
+      <ul>
+        <li>📞 038 29 253 84</li>
+        <li>✉️ <a href="rakotoniainamahandry1608@gmail.com">rakotoniainamahandry1608@gmail.com</a></li>
+        <li>📍 Antananarivo,Madagascar </li>
+        <li>🔗 <a href="https://github.com/mahandryig-dev">https://github.com/mahandryig-dev</a></li>
+      </ul>
+
+      <!-- COMPÉTENCES : le niveau se règle avec width:XX%
+           (ex. 90% = très bon, 50% = moyen). -->
+      <h2>Compétences</h2>
+      <div class="competence">
+        Langage C
+        <div class="barre"><span style="width: 40%"></span></div>
+      </div>
+      <div class="competence">
+        HTML / CSS
+        <div class="barre"><span style="width: 70%"></span></div>
+      </div>
+      <div class="competence">
+        éléctronique
+        <div class="barre"><span style="width: 50%"></span></div>
+      </div>
+
+      <!-- LANGUES -->
+      <h2>Langues</h2>
+      <ul>
+        <li>Français : langue maternelle</li>
+        <li>Anglais : intermédiaire</li>
+      </ul>
+
+      <!-- CENTRES D'INTÉRÊT -->
+      <h2>Centres d'intérêt</h2>
+      <ul>
+        <li>Programmation</li>
+        <li>Musique</li>
+        <li>Sport</li>
+      </ul>
+    </aside>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <section class="principal">
+
+      <!-- NOM ET MÉTIER -->
+      <h1>Prénom Nom</h1>
+      <p class="metier">Étudiant en informatique</p>
+
+      <!-- PROFIL : ta présentation en 2 ou 3 phrases -->
+      <h2>Profil</h2>
+      <p>
+        Étudiant motivé et rigoureux, à la recherche d'un stage pour mettre en
+        pratique mes connaissances en programmation et en développement web.
+      </p>
+
+      <!-- EXPÉRIENCES : un <div class="bloc"> = une expérience.
+           Pour en ajouter une : copie un bloc complet et colle-le dessous. -->
+      <h2>Expériences</h2>
+
+      <div class="bloc">
+        <span class="date">Juin 2026 – Août 2026</span>
+        <h3>Stagiaire développeur</h3>
+        <p class="lieu">Nom de l'entreprise, Ville</p>
+        <ul>
+          <li>Description d'une mission réalisée</li>
+          <li>Description d'une autre mission</li>
+        </ul>
+      </div>
+
+      <div class="bloc">
+        <span class="date">2025 – 2026</span>
+        <h3>Projet  : Coffre fort Éléctronique</h3>
+        <p class="lieu">Projet en autonomie</p>
+        <ul>
+          <li>Création d'un coffre fort éléctronique , à l'aide de language C et Arduino</li>
+        </ul>
+      </div>
+
+      <!-- FORMATION : même principe que les expériences -->
+      <h2>Formation</h2>
+
+      <div class="bloc">
+        <span class="date">2025 – 2028</span>
+        <h3>L2 en Éléctronique Système Informatique et Inteligence Artificielle</h3>
+        <p class="lieu">ISPM, Antsobolo</p>
+      </div>
+
+      <div class="bloc">
+        <span class="date">2025</span>
+        <h3>Baccalauréat</h3>
+        <p class="lieu">LPMA Ambohibao, Ambohibao</p>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>

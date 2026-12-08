@@ -1,0 +1,138 @@
+/* =====================================================
+   1) COULEURS ET POLICES  -> le plus simple à changer
+   Modifie seulement les valeurs ci-dessous : tout le CV suit.
+   ===================================================== */
+:root {
+  --couleur-principale: #1f4e5f;  /* barre latérale, titres */
+  --couleur-accent: #e07a3f;      /* petits traits et détails */
+  --couleur-texte: #26323a;       /* texte principal */
+  --couleur-texte-doux: #66737b;  /* dates, sous-titres */
+  --couleur-fond-page: #e9edf0;   /* fond autour de la feuille */
+  --couleur-fond-cv: #ffffff;     /* fond de la feuille */
+  --police: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --taille-texte: 15px;           /* taille générale du texte */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--police);
+  font-size: var(--taille-texte);
+  line-height: 1.55;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond-page);
+  padding: 24px;
+}
+
+/* =====================================================
+   2) LA FEUILLE (largeur et structure)
+   ===================================================== */
+.cv {
+  max-width: 900px;            /* largeur maximale de la feuille */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 290px 1fr;  /* 290px = largeur de la barre latérale */
+  background: var(--couleur-fond-cv);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .12);
+}
+
+/* =====================================================
+   3) BARRE LATÉRALE (gauche)
+   ===================================================== */
+.lateral {
+  background: var(--couleur-principale);
+  color: #f2f6f8;
+  padding: 36px 26px;
+}
+
+.photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;          /* 50% = rond ; mets 8px pour un carré arrondi */
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 24px;
+  border: 4px solid var(--couleur-accent);
+  background: #cfd9de;
+}
+
+.lateral h2 {
+  font-size: 1rem;
+  margin: 28px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--couleur-accent);
+}
+
+.lateral ul { list-style: none; }
+.lateral li { margin-bottom: 8px; word-break: break-word; }
+.lateral a { color: inherit; text-decoration: none; }
+.lateral a:hover { text-decoration: underline; }
+
+/* Niveau des compétences (barres) */
+.competence { margin-bottom: 12px; }
+.barre {
+  height: 6px;
+  background: rgba(255, 255, 255, .25);
+  border-radius: 3px;
+  margin-top: 4px;
+}
+.barre span {
+  display: block;
+  height: 100%;
+  background: var(--couleur-accent);
+  border-radius: 3px;
+  /* Le niveau est défini directement dans le HTML avec style="width:80%" */
+}
+
+/* =====================================================
+   4) CONTENU PRINCIPAL (droite)
+   ===================================================== */
+.principal { padding: 36px 38px; }
+
+.principal h1 {
+  font-size: 2.2rem;           /* taille du nom */
+  line-height: 1.1;
+  color: var(--couleur-principale);
+}
+
+.metier {
+  font-size: 1.1rem;
+  color: var(--couleur-texte-doux);
+  margin: 6px 0 22px;
+}
+
+.principal h2 {
+  font-size: 1.1rem;
+  color: var(--couleur-principale);
+  margin: 28px 0 12px;
+  padding-left: 10px;
+  border-left: 4px solid var(--couleur-accent);
+}
+
+/* Un bloc = une expérience ou une formation */
+.bloc { margin-bottom: 18px; }
+.bloc h3 { font-size: 1rem; }
+.bloc .lieu { color: var(--couleur-texte-doux); }
+.bloc .date {
+  font-size: .85rem;
+  color: var(--couleur-accent);
+  font-weight: 600;
+}
+.bloc ul { margin: 6px 0 0 18px; }
+
+/* =====================================================
+   5) TÉLÉPHONE : une seule colonne sur petit écran
+   ===================================================== */
+@media (max-width: 720px) {
+  body { padding: 0; }
+  .cv { grid-template-columns: 1fr; }
+}
+
+/* =====================================================
+   6) IMPRESSION / PDF : pas de fond gris ni d'ombre
+   ===================================================== */
+@media print {
+  body { background: none; padding: 0; }
+  .cv { box-shadow: none; max-width: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
